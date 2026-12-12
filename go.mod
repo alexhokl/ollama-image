@@ -3,7 +3,7 @@ module github.com/alexhokl/ollama-image
 go 1.27.5
 
 require (
-	github.com/alexhokl/helper v0.0.94
+	github.com/alexhokl/helper v0.0.102
 	github.com/ollama/ollama v0.32.14
 	github.com/spf13/cobra v1.10.1
 )
